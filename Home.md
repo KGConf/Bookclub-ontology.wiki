@@ -1,6 +1,6 @@
 ### Welcome to the Bookclub-ontology wiki!
 
-## Mission Statement:
+### Mission Statement:
 
 The goal of the KGC Book Club Ontology Working Group is to support ongoing learning and community efforts around the KGC Book Club program.
 
