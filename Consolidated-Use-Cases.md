@@ -123,9 +123,11 @@ Themes:
     - **Primary Actor:** Potentially any interested party
     - **Secondary Actor(s):** Bookclub ontology designers, interface designers, KGC leadership
 ---
+
 ## Steve Gillespie
 
 1. **Use Case Description Information** Employ taxonomy to identify related content in books
+
     - **Name:** Taxonomy Search
     - **Goal:** I want to be able to identify all book content—and related materials and sessions—related to a concept in a master taxonomy
     - **Use Case Team Leader/Members:** All KGC members
@@ -134,7 +136,7 @@ Themes:
     - **Primary Actor:** Potentially any interested party
     - **Secondary Actor(s):** Bookclub taxonomy designers, interface designers, KGC leadership
 
-
+---
 
 ## Collective Use Case Brainstorm (imported from KGC Ontology Project)
 
