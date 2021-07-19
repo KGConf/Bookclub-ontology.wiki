@@ -24,14 +24,13 @@
 
 - Suite of apps can be built on top
 
----
-
-Themes:
+#### Themes:
 
 - SEO/discovery
 - Quick reference
 - Education
 
+---
 
 ## Bob Lucas
 
@@ -45,7 +44,7 @@ Themes:
 - **Primary Actor:** Book Club member
 - **Secondary Actor(s):** ???
 
-**Scope Questions/**
+**Scope Questions**
 
     - What is relevant information
 
@@ -57,6 +56,7 @@ Themes:
         - What subjects areas (domains) can benefit from KGs
         - What are the basic essential steps of developing a KG
 
+-- 
 ## Matei Canavra
 
 ### Member
@@ -73,7 +73,7 @@ Themes:
 - SEO funnel
 - Create central knowledge hub into which information and resources from community can flow, with bookclub sessions & book notes as "anchor"
 
-    ### Author
+### Author
 
 - Supplementary material to accompany book & its resources
 - SEO funnel + discovery mechanism for the book
@@ -82,13 +82,13 @@ Themes:
 
 - Suite of apps can be built on top
 
-    ---
-
 Themes:
 
 - SEO/discovery
 - Quick reference
 - Education
+
+---
 
 ## Glenn Clatworthy
 
@@ -123,7 +123,7 @@ Themes:
     - **Primary Actor:** Potentially any interested party
     - **Secondary Actor(s):** Bookclub ontology designers, interface designers, KGC leadership
 
-    ## Steve Gillespie
+## Steve Gillespie
 
     1. **Use Case Description Information** Employ taxonomy to identify related content in books
     - **Name:** Taxonomy Search
