@@ -56,7 +56,7 @@
         - What subjects areas (domains) can benefit from KGs
         - What are the basic essential steps of developing a KG
 
--- 
+---
 ## Matei Canavra
 
 ### Member
@@ -122,7 +122,7 @@ Themes:
     - **Trigger Event(s):** User navigates to a KGC search page
     - **Primary Actor:** Potentially any interested party
     - **Secondary Actor(s):** Bookclub ontology designers, interface designers, KGC leadership
-
+---
 ## Steve Gillespie
 
     1. **Use Case Description Information** Employ taxonomy to identify related content in books
