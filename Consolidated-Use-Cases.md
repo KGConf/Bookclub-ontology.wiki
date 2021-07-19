@@ -1,6 +1,6 @@
 # Consolidated Use Cases
 
-## Mattias Sesboüé
+## Mattias S.
 
 ### Member
 
@@ -32,7 +32,7 @@
 
 ---
 
-## Bob Lucas
+## Bob L.
 
 - **Name:** Find Information
 - **Goal:** As a book club member, I want to find information relative to a specific subject of interest [See Glenn's first use case]
@@ -57,7 +57,7 @@
         - What are the basic essential steps of developing a KG
 
 ---
-## Matei Canavra
+## Matei C.
 
 ### Member
 
@@ -90,7 +90,7 @@ Themes:
 
 ---
 
-## Glenn Clatworthy
+## Glenn C.
 
 1. **Use Case Description Information** The following defines information that pertains to this particular use case. Each piece of information is important in understanding the purpose behind the use case.
     - **Name:** Concept search based on taxonomy
@@ -124,7 +124,7 @@ Themes:
     - **Secondary Actor(s):** Bookclub ontology designers, interface designers, KGC leadership
 ---
 
-## Steve Gillespie
+## Steve G.
 
 1. **Use Case Description Information** Employ taxonomy to identify related content in books
 
@@ -143,13 +143,13 @@ Themes:
 
 | Suggested by  | Primary Actor      | Title                  | Goal                    | Pre-condition | Post-condition |
 | :------------ | :---------------- | :-------------------------- | :--------------------- | :---------------- | ------------------ |
-| Bob Lucas     | Bookclub Member    | Follow Your Nose             |Use "follow-your-nose" to discover relevant information about a particular topic |
-| Glenn Clatworthy    | Bookclub Member  | SPARQL book queries  |I want to be able run SPARQL queries—and my own variations—on all example datasets supplied by book authors through an online interface | The user must be a book club participant or someone otherwise authorized to access book examples. | The user will be able to write and run SPARQL queries on example data |
-| Glenn Clatworthy | Community | KGC Ontology Queries | I want to be able to access the complete triple store documenting the Knowledge Graph Conference ontology via SPARQL queries or a web-based interface | Book team leadership sign off on public documentation and access levels | The user is able to query the entire KGC ontology |
-| Glenn Clatworthy | Community | Concept search based on taxonomy | I'm trying to understand specific concepts or terms and want to find the clearest, most direct path to an answer in the books, bookclub video sections, or wiki | The user is a novice in the subject area and needs clear-cut direction | The user is confident that they understand the concept or term |
-| Matei Canavra | Bookclub Member | Tool Discovery | Discover tools for achieving particular goal | 
-| Matei Canavra | Bookclub Member | Bookclub Discovery | Discover new information across multiple bookclubs |
-| Robert Muil | Bookclub Member | Generate a learning path for a specified Topic | Be able to retrieve an ordered list of learning resources to proceed through, in order to learn a specified Topic with minimal unnecessary reading and diversion. | Have a mechanism to specify a 'starting place' - e.g. completed uni courses, a set of already known topics, etc. Have a mechanism to prioritise overlapping resources. | The specified Topic is sufficient understood by the actor. Minimal extraneous material has been consumed, given actor's starting place.|
+| Bob L.    | Bookclub Member    | Follow Your Nose             |Use "follow-your-nose" to discover relevant information about a particular topic |
+| Glenn C.    | Bookclub Member  | SPARQL book queries  |I want to be able run SPARQL queries—and my own variations—on all example datasets supplied by book authors through an online interface | The user must be a book club participant or someone otherwise authorized to access book examples. | The user will be able to write and run SPARQL queries on example data |
+| Glenn C. | Community | KGC Ontology Queries | I want to be able to access the complete triple store documenting the Knowledge Graph Conference ontology via SPARQL queries or a web-based interface | Book team leadership sign off on public documentation and access levels | The user is able to query the entire KGC ontology |
+| Glenn C. | Community | Concept search based on taxonomy | I'm trying to understand specific concepts or terms and want to find the clearest, most direct path to an answer in the books, bookclub video sections, or wiki | The user is a novice in the subject area and needs clear-cut direction | The user is confident that they understand the concept or term |
+| Matei C. | Bookclub Member | Tool Discovery | Discover tools for achieving particular goal | 
+| Matei C. | Bookclub Member | Bookclub Discovery | Discover new information across multiple bookclubs |
+| Robert M. | Bookclub Member | Generate a learning path for a specified Topic | Be able to retrieve an ordered list of learning resources to proceed through, in order to learn a specified Topic with minimal unnecessary reading and diversion. | Have a mechanism to specify a 'starting place' - e.g. completed uni courses, a set of already known topics, etc. Have a mechanism to prioritise overlapping resources. | The specified Topic is sufficient understood by the actor. Minimal extraneous material has been consumed, given actor's starting place.|
 |Unidentified | Community | Direct new members to a central information hub | Help new members |
 |Unidentified| Organization | ? Upskill your workforce or team |
 |Unidentified | Bookclub Member | Review missed bookclub session |
