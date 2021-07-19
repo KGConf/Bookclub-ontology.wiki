@@ -32,19 +32,20 @@ Themes:
 - Quick reference
 - Education
 
-    ## Bob Lucas
 
-    - **Name:** Find Information
-    - **Goal:** As a book club member, I want to find information relative to a specific subject of interest [See Glenn's first use case]
-    - **Use Case Team Leader/Members:** Book Club Member
-    - **Pre-Condition:** Member thinks there maybe information in the book club archives that will help inform the  member about the subject of interest.
-    - **Post-Condition:** Member has some amount of information that provides member with ability to absorb and decide course of action.
-    - **Constraints/Issues/Risks:** ????
-    - **Trigger Event(s):** Some situation causes member to be interested in specific subject
-    - **Primary Actor:** Book Club member
-    - **Secondary Actor(s):** ???
+## Bob Lucas
 
-    **Scope Questions/**
+- **Name:** Find Information
+- **Goal:** As a book club member, I want to find information relative to a specific subject of interest [See Glenn's first use case]
+- **Use Case Team Leader/Members:** Book Club Member
+- **Pre-Condition:** Member thinks there maybe information in the book club archives that will help inform the  member about the subject of interest.
+- **Post-Condition:** Member has some amount of information that provides member with ability to absorb and decide course of action.
+- **Constraints/Issues/Risks:** ????
+- **Trigger Event(s):** Some situation causes member to be interested in specific subject
+- **Primary Actor:** Book Club member
+- **Secondary Actor(s):** ???
+
+**Scope Questions/**
 
     - What is relevant information
 
@@ -56,41 +57,38 @@ Themes:
         - What subjects areas (domains) can benefit from KGs
         - What are the basic essential steps of developing a KG
 
-    ## Matei Canavra
+## Matei Canavra
 
-    ### Member
+### Member
 
-    - Search for particular information across multiple bookclub sessions
-    - Quick learning and reference resource
-    - Discovery resource
+- Search for particular information across multiple bookclub sessions
+- Quick learning and reference resource
+- Discovery resource
 
-    ### Community
+### Community
 
-    - Create educational material (e.g. courses) using the structured information, videos, etc. from bookclub sessions and book notes
-
-        Create an introductory "Semantic Web" course based on structured information and videos from bookclub sessions
-
-    - Create "entry point" for new members
-    - SEO funnel
-    - A new
-    - Create central knowledge hub into which information and resources from community can flow, with bookclub sessions & book notes as "anchor"
+- Create educational material (e.g. courses) using the structured information, videos, etc. from bookclub sessions and book notes
+    - Create an introductory "Semantic Web" course based on structured information and videos from bookclub sessions
+- Create "entry point" for new members
+- SEO funnel
+- Create central knowledge hub into which information and resources from community can flow, with bookclub sessions & book notes as "anchor"
 
     ### Author
 
-    - Supplementary material to accompany book & its resources
-    - SEO funnel + discovery mechanism for the book
+- Supplementary material to accompany book & its resources
+- SEO funnel + discovery mechanism for the book
 
-    ### World
+### World
 
-    - Suite of apps can be built on top
+- Suite of apps can be built on top
 
     ---
 
-    Themes:
+Themes:
 
-    - SEO/discovery
-    - Quick reference
-    - Education
+- SEO/discovery
+- Quick reference
+- Education
 
 ## Glenn Clatworthy
 
