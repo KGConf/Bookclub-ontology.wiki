@@ -1,6 +1,6 @@
 At the beginning of the process, members brainstormed on lists of concepts that be covered in the bookclub ontology. The general template came from chapter 1 of Michael Uschold's _Demystifying OWL for the Enterprise_.
 
-## Teodora Petkova:
+## Teodora P.:
 
 1. Brainstorm a dozen or so key "things" that exist within the subject area you are modeling
     - Book
@@ -67,7 +67,7 @@ At the beginning of the process, members brainstormed on lists of concepts that 
 
 ---
 
-## Matthias Sesboüé:
+## Matthias S.:
 
 ## Use cases:
 
@@ -123,7 +123,7 @@ Some competency questions:
 
 --- 
 
-## Larry Swanson:
+## Larry S.:
 
 - Classes (T-box)
     - Book
@@ -157,7 +157,7 @@ Some competency questions:
 
 ---
 
-## Glenn Clatworthy:
+## Glenn C.:
 
 **Classes**:
 
@@ -276,7 +276,7 @@ Reference → hasReferenceLabel → [literal]
 
 ---
 
-## Bob Lucas:
+## Bob L.:
 
 - Classes (T-box)
     - Book
