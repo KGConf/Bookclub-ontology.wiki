@@ -123,6 +123,40 @@ Some competency questions:
 
 --- 
 
+## Larry Swanson:
+
+- Classes (T-box)
+    - Book
+        - BookContent
+            - BookAcknowledgement
+            - BookAuthorBio
+            - BookBibliography
+            - BookForward
+            - BookIndex
+            - BookPreface
+            - Chapter
+                - SubChapter
+                    - SummarySection
+                        - FundamentalConcept
+- Object Properties (T-box)
+    - Type
+    - ???
+- Data Properties (T-box)
+    - hasHardCoverISBN
+    - hasOrderID
+    - hasPublishedDate
+    - hasTitle
+    - hasLabel
+- Individuals (A-box)
+
+    _SemanticWebForTheWorkingOntologist
+
+    _WhatIsAWeb
+
+    _WhatisTheSemanticWeb
+
+---
+
 ## Glenn Clatworthy:
 
 **Classes**:
