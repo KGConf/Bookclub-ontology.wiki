@@ -1,4 +1,4 @@
-The following summary analysis of Chapter 1 of Dean Allemang's _Semantic Web for the Working Ontologist_ was prepared by Bob L. and Keith C.:
+The following summary analysis of Dean Allemang's _Semantic Web for the Working Ontologist_ was prepared by Bob L. and Keith C.:
 
 | Chapter  | Summary                                                           | ConceptText                                                                                                                                                                                                                                                                                                                                           |
 | -------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
