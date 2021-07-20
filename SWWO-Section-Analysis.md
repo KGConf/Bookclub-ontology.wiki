@@ -1,4 +1,4 @@
-The following analysis was performed by Bob L. and Keith C:
+The following analysis of Dean Allemang's _Semantic Web for the Working Ontologist_was performed by Bob L. and Keith C:
 
 | ﻿Chapter | Subject                                       | Page |
 | -------- | --------------------------------------------- | ---- |
