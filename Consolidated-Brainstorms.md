@@ -312,15 +312,15 @@ Reference → hasReferenceLabel → [literal]
 
 | Subject  | Predicate | Object |
 |: --- | :--- | :---|
-_SemanticWebForTheWorkingOntologist |  Type   		  | Book |
-_SemanticWebForTheWorkingOntologist |  hasHardCoverISBN   | 978-1-4503-7617-4 |
-_SemanticWebForTheWorkingOntologist |  hasPublishedDate   | 2018 |
-_WhatIsTheSemanticWeb               |  Type               | Chapter |
-_WhatIsTheSemanticWeb               |  hasOrderID         | 1.0 |
-_WhatIsTheSemanticWeb               |  hasLabel           | What Is the Semantic Web |
-_WhatIsTheWeb                       |  Type               | SubChapter |
-_WhatIsTheWeb                       |  hasOrderId         | 1.1 |
-_WhatIsTheWeb                       |  hasLabel           | What Is the Web |
+| _SemanticWebForTheWorkingOntologist |  Type   		  | Book |
+| _SemanticWebForTheWorkingOntologist |  hasHardCoverISBN   | 978-1-4503-7617-4 |
+| _SemanticWebForTheWorkingOntologist |  hasPublishedDate   | 2018 |
+| _WhatIsTheSemanticWeb               |  Type               | Chapter |
+| _WhatIsTheSemanticWeb               |  hasOrderID         | 1.0 |
+| _WhatIsTheSemanticWeb               |  hasLabel           | What Is the Semantic Web |
+| _WhatIsTheWeb                       |  Type               | SubChapter |
+| _WhatIsTheWeb                       |  hasOrderId         | 1.1 |
+| _WhatIsTheWeb                       |  hasLabel           | What Is the Web |
 
 Let's try that again:
 
