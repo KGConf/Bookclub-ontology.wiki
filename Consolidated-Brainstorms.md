@@ -310,7 +310,7 @@ Reference → hasReferenceLabel → [literal]
 
 ### Assertions (A-box):
 
-Subject  | Predicate | Object |
+| Subject  | Predicate | Object |
 |: --- | :--- | :---|
 _SemanticWebForTheWorkingOntologist |  Type   		  | Book |
 _SemanticWebForTheWorkingOntologist |  hasHardCoverISBN   | 978-1-4503-7617-4 |
