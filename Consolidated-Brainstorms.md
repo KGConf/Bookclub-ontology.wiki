@@ -321,3 +321,10 @@ _WhatIsTheSemanticWeb               |  hasLabel           | What Is the Semantic
 _WhatIsTheWeb                       |  Type               | SubChapter |
 _WhatIsTheWeb                       |  hasOrderId         | 1.1 |
 _WhatIsTheWeb                       |  hasLabel           | What Is the Web |
+
+Let's try that again:
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
