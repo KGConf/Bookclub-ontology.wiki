@@ -86,7 +86,7 @@ At the beginning of the process, members brainstormed on lists of concepts that 
     - Is there an order in the topics to understand? (a learning path?)
     - Who were the attendees? What was their background? And what kind of questions did they ask?
 
-# Based on Michael Uschold book first chapter exercises
+## Based on Michael Uschold book first chapter exercises
 
 I have started to write down some words:
 
