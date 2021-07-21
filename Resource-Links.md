@@ -7,7 +7,7 @@
 | [Ontology Development 101--A Guide to Creating Your First Ontology](https://protege.stanford.edu/publications/ontology_development/ontology101.pdf  ) | Natalya F. Noy and Deborah L. McGuinness | Larry S. | February 2, 2021 12:20 PM |
 | [A Process for Developing a Domain Ontology](https://dl.acm.org/doi/pdf/10.5555/1273659.1273661)                                                 | Larry S. | February 2, 2021 12:14 PM |
 | [Semantic Models for Constructing Knowledge Graphs](https://towardsdatascience.com/semantic-models-for-constructing-knowledge-graphs-38c0a1df316a)  | Giuseppe Futia   | Larry S. | February 2, 2021 12:14 PM |
-| [Evaluating Ontologies with Competency Questions--IEEE](https://www.researchgate.net/publication/261194190_Evaluating_Ontologies_with_Competency_Questions) | Larry S. | February 2, 2021 12:16 PM |
+| [Evaluating Ontologies with Competency Questions--IEEE](https://www.researchgate.net/publication/261194190_Evaluating_Ontologies_with_Competency_Questions) | Camila Bezerra, Fred Freitas, Filipe Santana Centro de Informática (CIn) Universidade Federal de Pernambuco | Larry S. | February 2, 2021 12:16 PM |
 | [Ontology Based Domain Modeling for Consistent Content Change Management](https://panel.waset.org/publications/12077/pdf)                                                     | Larry S. | February 2, 2021 12:18 PM |
 | [40 Use Case Templates and Examples (Word, PDF)--TemplateLab](https://templatelab.com/use-case-templates/ )                                                       | Matei C. | February 9, 2021 11:29 AM |
 | [The TEI Guidelines](https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html)   | Matei C. | February 9, 2021 11:32 AM |
