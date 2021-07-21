@@ -10,4 +10,4 @@
 | [Evaluating Ontologies with Competency Questions--IEEE](https://www.researchgate.net/publication/261194190_Evaluating_Ontologies_with_Competency_Questions) | Camila Bezerra, Fred Freitas, Filipe Santana da Silva | Larry S. | February 2, 2021 12:16 PM |
 | Ontology Based Domain Modeling for Consistent Content Change Management (broken link)| | Larry S. | February 2, 2021 12:18 PM |
 | [40 Use Case Templates and Examples (Word, PDF)](https://templatelab.com/use-case-templates/ )  | TemplateLab                                                   | Matei C. | February 9, 2021 11:29 AM |
-| [The TEI Guidelines](https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html)   | Matei C. | February 9, 2021 11:32 AM |
+| [The TEI Guidelines](https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html)  | Text Encoding Initiative | Matei C. | February 9, 2021 11:32 AM |
