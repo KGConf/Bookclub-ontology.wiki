@@ -8,6 +8,6 @@
 | [A Process for Developing a Domain Ontology](https://dl.acm.org/doi/pdf/10.5555/1273659.1273661)                                                 | Larry S. | February 2, 2021 12:14 PM |
 | [Semantic Models for Constructing Knowledge Graphs--Giuseppe Futia](https://towardsdatascience.com/semantic-models-for-constructing-knowledge-graphs-38c0a1df316a)     | Larry S. | February 2, 2021 12:14 PM |
 | [Evaluating Ontologies with Competency Questions--IEEE](https://www.researchgate.net/publication/261194190_Evaluating_Ontologies_with_Competency_Questions) | Larry S. | February 2, 2021 12:16 PM |
-| Ontology based Domain Modelling for Consistent Content Change Management                                 | https://panel.waset.org/publications/12077/pdf                                                     | Larry Swanson | February 2, 2021 12:18 PM |
-| 40 Use Case Templates & Examples (Word, PDF) ᐅ TemplateLab                                               | https://templatelab.com/use-case-templates/                                                        | Matei Canavra | February 9, 2021 11:29 AM |
-| The TEI Guidelines                                                                                       | https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html                                        | Matei Canavra | February 9, 2021 11:32 AM |
+| [Ontology Based Domain Modeling for Consistent Content Change Management](https://panel.waset.org/publications/12077/pdf)                                                     | Larry S. | February 2, 2021 12:18 PM |
+| [40 Use Case Templates and Examples (Word, PDF)--TemplateLab](https://templatelab.com/use-case-templates/ )                                                       | Matei C. | February 9, 2021 11:29 AM |
+| [The TEI Guidelines](https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html)   | Matei C. | February 9, 2021 11:32 AM |
