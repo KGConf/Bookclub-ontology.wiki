@@ -5,9 +5,9 @@
 | [Reification is a Red Herring](http://www.bobdc.com/blog/reification-is-a-red-herring/) | Bob DuCharme |                                                                     Matei C. | January 27, 2021 11:59 AM |
 | [Maps, the Territory, and Meta-Rationality](https://metarationality.com/maps-and-territory#fn_6 ) | David Chapman | Matei C. | January 26, 2021 6:17 PM  |
 | [Ontology Development 101--A Guide to Creating Your First Ontology](https://protege.stanford.edu/publications/ontology_development/ontology101.pdf  ) | Natalya F. Noy and Deborah L. McGuinness | Larry S. | February 2, 2021 12:20 PM |
-| [A Process for Developing a Domain Ontology](https://dl.acm.org/doi/pdf/10.5555/1273659.1273661)                                                 | Larry S. | February 2, 2021 12:14 PM |
+| [A Process for Developing a Domain Ontology](https://dl.acm.org/doi/pdf/10.5555/1273659.1273661) | Graciela Brusa, Ma. Laura Caliusco, Omar Chiotti   | Larry S. | February 2, 2021 12:14 PM |
 | [Semantic Models for Constructing Knowledge Graphs](https://towardsdatascience.com/semantic-models-for-constructing-knowledge-graphs-38c0a1df316a)  | Giuseppe Futia   | Larry S. | February 2, 2021 12:14 PM |
 | [Evaluating Ontologies with Competency Questions--IEEE](https://www.researchgate.net/publication/261194190_Evaluating_Ontologies_with_Competency_Questions) | Camila Bezerra, Fred Freitas, Filipe Santana da Silva | Larry S. | February 2, 2021 12:16 PM |
-| Ontology Based Domain Modeling for Consistent Content Change Management (broken link)| Larry S. | February 2, 2021 12:18 PM |
+| Ontology Based Domain Modeling for Consistent Content Change Management (broken link)| | Larry S. | February 2, 2021 12:18 PM |
 | [40 Use Case Templates and Examples (Word, PDF)](https://templatelab.com/use-case-templates/ )  | TemplateLab                                                   | Matei C. | February 9, 2021 11:29 AM |
 | [The TEI Guidelines](https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html)   | Matei C. | February 9, 2021 11:32 AM |
