@@ -1,5 +1,4 @@
-|      Chapter/ | Subject                                       |   Page/HC |   Page/EC |
-|   Sub-Chapter |                                               |           |           |
+| Chapter / Sub-Chapter | Subject                                       |   Page/HC |   Page/EC |
 |--------------:|:----------------------------------------------|----------:|----------:|
 |          1    | What Is the Semantic Web                      |         1 |        18 |
 |          1.1  | What Is a Web                                 |         2 |        19 |
