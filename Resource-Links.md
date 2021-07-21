@@ -9,5 +9,5 @@
 | [Semantic Models for Constructing Knowledge Graphs](https://towardsdatascience.com/semantic-models-for-constructing-knowledge-graphs-38c0a1df316a)  | Giuseppe Futia   | Larry S. | February 2, 2021 12:14 PM |
 | [Evaluating Ontologies with Competency Questions--IEEE](https://www.researchgate.net/publication/261194190_Evaluating_Ontologies_with_Competency_Questions) | Camila Bezerra, Fred Freitas, Filipe Santana da Silva | Larry S. | February 2, 2021 12:16 PM |
 | [Ontology Based Domain Modeling for Consistent Content Change Management](https://panel.waset.org/publications/12077/pdf)                                                     | Larry S. | February 2, 2021 12:18 PM |
-| [40 Use Case Templates and Examples (Word, PDF)--TemplateLab](https://templatelab.com/use-case-templates/ )                                                       | Matei C. | February 9, 2021 11:29 AM |
+| [40 Use Case Templates and Examples (Word, PDF)](https://templatelab.com/use-case-templates/ )  | TemplateLab                                                   | Matei C. | February 9, 2021 11:29 AM |
 | [The TEI Guidelines](https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html)   | Matei C. | February 9, 2021 11:32 AM |
