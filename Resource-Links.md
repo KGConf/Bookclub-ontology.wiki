@@ -1,6 +1,6 @@
 | ﻿Title          | Source | Added By   | Date Added      |
 | ---------------| ------ |------------| ---------------:|
-| [Document Knowledge Graphs with NLP and ML](https://allegrograph.com/document-knowledge-graphs-with-nlp-and-ml/) |Franz Inc. |                            | Matei C. | February 2, 2021 11:52 AM |
+| [Document Knowledge Graphs with NLP and ML](https://allegrograph.com/document-knowledge-graphs-with-nlp-and-ml/) |Franz Inc. |                            Matei C. | February 2, 2021 11:52 AM |
 | [Three Models](https://jarango.com/2021/01/29/three-models/) | Jorge Arango | Matei C. | February 2, 2021 11:23 AM |
 | [Reification is a Red Herring](http://www.bobdc.com/blog/reification-is-a-red-herring/) | Bob DuCharme |                                                                    | Matei C. | January 27, 2021 11:59 AM |
 | [Maps, the Territory, and Meta-Rationality](https://metarationality.com/maps-and-territory#fn_6 ) | David Chapman | Matei C. | January 26, 2021 6:17 PM  |
