@@ -1,4 +1,4 @@
-| ﻿Title                                                                                                   | URL                                                                                                | Created By    | Date Added                |
+| ﻿Title  | URL    | Created By    | Date Added                |
 | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ------------- | ------------------------- |
 | Document Knowledge Graphs with NLP and ML | AllegroGraph                                                 | https://allegrograph.com/document-knowledge-graphs-with-nlp-and-ml/                                | Matei Canavra | February 2, 2021 11:52 AM |
 | Three Models – Jorge Arango                                                                              | https://jarango.com/2021/01/29/three-models/                                                       | Matei Canavra | February 2, 2021 11:23 AM |
