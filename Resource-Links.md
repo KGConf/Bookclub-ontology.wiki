@@ -1,8 +1,8 @@
 | ﻿Title          | Source | Added By   | Date Added      |
 | ---------------| ------ |------------| ---------------:|
-| [Document Knowledge Graphs with NLP and ML](https://allegrograph.com/document-knowledge-graphs-with-nlp-and-ml/ |Franz Inc. |                            ) | Matei C. | February 2, 2021 11:52 AM |
-| [Three Models--Jorge Arango](https://jarango.com/2021/01/29/three-models/) | Matei C. | February 2, 2021 11:23 AM |
-| [Reification is a Red Herring](http://www.bobdc.com/blog/reification-is-a-red-herring/)                                                                     | Matei C. | January 27, 2021 11:59 AM |
+| [Document Knowledge Graphs with NLP and ML](https://allegrograph.com/document-knowledge-graphs-with-nlp-and-ml/) |Franz Inc. |                            | Matei C. | February 2, 2021 11:52 AM |
+| [Three Models](https://jarango.com/2021/01/29/three-models/) | Jorge Arango | Matei C. | February 2, 2021 11:23 AM |
+| [Reification is a Red Herring](http://www.bobdc.com/blog/reification-is-a-red-herring/) | Bob DuCharme |                                                                    | Matei C. | January 27, 2021 11:59 AM |
 | [Maps, the Territory, and Meta-Rationality](https://metarationality.com/maps-and-territory#fn_6 ) | Matei C. | January 26, 2021 6:17 PM  |
 | [Ontology Development 101--A Guide to Creating Your First Ontology](https://protege.stanford.edu/publications/ontology_development/ontology101.pdf  ) | Larry S. | February 2, 2021 12:20 PM |
 | [A Process for Developing a Domain Ontology](https://dl.acm.org/doi/pdf/10.5555/1273659.1273661)                                                 | Larry S. | February 2, 2021 12:14 PM |
