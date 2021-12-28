@@ -8,4 +8,4 @@ Even using a suboptimal setup like this, we got some interesting results.  As an
 
 I am not quite sure how to promote a "candidate" concept to a full concept, or how to organize these in a hierarchy; I am interested in learning how to do this.  But this simple effort seems to afford us a way to find suggested connections, so that the modeling task doesn't seem like we are just writing a new book (which is quite an undertaking). 
 
- 
+ I tried to include an image in this wiki, but I can't figure out how. 
